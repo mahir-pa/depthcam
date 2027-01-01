@@ -4,3 +4,6 @@ A static browser-based research playground for Apple Depth Pro 2 S, using [Chris
 Open the GitHub Pages site or serve via `python3 -m http.server 8000`. Chromium browsers with WebGPU are recommended.
 
 Apple Machine Learning Research Model is licensed under the Apple Machine Learning Research Model License Agreement, for non-commercial scientific research and academic development only. Model weights are not distributed here. See https://github.com/apple-aiml-research/ml-depth-pro-2/blob/main/LICENSE_MODEL. The ONNX conversion is unofficial. Original paper: https://arxiv.org/abs/2611.26603.
+
+## Captures
+Take Photo saves a rendered PNG. Record captures the rendered canvas as MP4 when supported, or WebM otherwise (silent). After capture, use Save file or the native Share sheet when supported. No media is uploaded. Use Flip to select front/rear camera on phones. Video preview performance is limited by depth inference speed.
